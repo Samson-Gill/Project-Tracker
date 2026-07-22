@@ -1,0 +1,36 @@
+import { TaskPriority, TaskStatus } from '@project-tracker/shared';
+
+export const TASK_STATUS_LABELS: Record<TaskStatus, string> = {
+  [TaskStatus.TODO]: 'To Do',
+  [TaskStatus.IN_PROGRESS]: 'In Progress',
+  [TaskStatus.REVIEW]: 'Review',
+  [TaskStatus.DONE]: 'Done',
+};
+
+export const TASK_STATUS_VARIANTS: Record<
+  TaskStatus,
+  'default' | 'secondary' | 'outline' | 'destructive' | 'success' | 'warning' | 'danger' | 'consumed'
+> = {
+  [TaskStatus.TODO]: 'secondary',
+  [TaskStatus.IN_PROGRESS]: 'warning',
+  [TaskStatus.REVIEW]: 'default',
+  [TaskStatus.DONE]: 'success',
+};
+
+export const TASK_PRIORITY_LABELS: Record<TaskPriority, string> = {
+  [TaskPriority.LOW]: 'Low',
+  [TaskPriority.MEDIUM]: 'Medium',
+  [TaskPriority.HIGH]: 'High',
+};
+
+export const TASK_PRIORITY_VARIANTS: Record<
+  TaskPriority,
+  'default' | 'secondary' | 'outline' | 'destructive' | 'success' | 'warning' | 'danger' | 'consumed'
+> = {
+  [TaskPriority.LOW]: 'consumed',
+  [TaskPriority.MEDIUM]: 'warning',
+  [TaskPriority.HIGH]: 'danger',
+};
+
+export const DEFAULT_TASKS_PAGE_SIZE = 10;
+export const DEFAULT_COMMENTS_PAGE_SIZE = 20;

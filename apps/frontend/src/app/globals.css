@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Brand palette */
+    --nw-pink: 326 86% 47%;
+    --nw-pink-light: 340 79% 85%;
+    --nw-black: 266 40% 18%;
+    --absent-red: 0 100% 50%;
+    --pending-yellow: 43 100% 50%;
+    --present-green: 146 100% 29%;
+    --attach-blue: 228 100% 35%;
+    --poll-red: 345 94% 37%;
+    --schedule-cyan: 194 65% 53%;
+    --tickets-purple: 254 50% 34%;
+    --primary-bg: 0 0% 98%;
+    --primary-separator: 228 17% 95%;
+
+    /* Semantic tokens */
+    --background: var(--primary-bg);
+    --foreground: var(--nw-black);
+    --card: 0 0% 100%;
+    --card-foreground: var(--nw-black);
+    --popover: 0 0% 100%;
+    --popover-foreground: var(--nw-black);
+    --primary: var(--nw-pink);
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 100%;
+    --secondary-foreground: var(--nw-pink);
+    --muted: 0 0% 96%;
+    --muted-foreground: 266 15% 45%;
+    --accent: 326 86% 97%;
+    --accent-foreground: var(--nw-pink);
+    --destructive: var(--absent-red);
+    --destructive-foreground: 0 0% 100%;
+    --success: var(--present-green);
+    --success-foreground: var(--present-green);
+    --warning: var(--pending-yellow);
+    --warning-foreground: var(--pending-yellow);
+    --border: var(--primary-separator);
+    --input: var(--primary-separator);
+    --ring: var(--nw-pink);
+    --radius: 0.5rem;
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: var(--nw-black);
+    --sidebar-primary: var(--nw-pink);
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 326 86% 97%;
+    --sidebar-accent-foreground: var(--nw-pink);
+    --sidebar-border: var(--primary-separator);
+    --sidebar-ring: var(--nw-pink);
+  }
+
+  .dark {
+    --background: var(--nw-black);
+    --foreground: 0 0% 98%;
+    --card: 266 35% 22%;
+    --card-foreground: 0 0% 98%;
+    --popover: 266 35% 22%;
+    --popover-foreground: 0 0% 98%;
+    --primary: var(--nw-pink);
+    --primary-foreground: 0 0% 100%;
+    --secondary: 266 30% 28%;
+    --secondary-foreground: 326 86% 75%;
+    --muted: 266 30% 28%;
+    --muted-foreground: 266 15% 65%;
+    --accent: 266 30% 28%;
+    --accent-foreground: 326 86% 75%;
+    --destructive: var(--absent-red);
+    --destructive-foreground: 0 0% 100%;
+    --success: 146 80% 45%;
+    --success-foreground: 146 80% 45%;
+    --warning: 43 100% 55%;
+    --warning-foreground: 43 100% 55%;
+    --border: 266 25% 30%;
+    --input: 266 25% 30%;
+    --ring: var(--nw-pink);
+    --sidebar-background: 266 40% 14%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: var(--nw-pink);
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 266 30% 22%;
+    --sidebar-accent-foreground: 326 86% 75%;
+    --sidebar-border: 266 25% 25%;
+    --sidebar-ring: var(--nw-pink);
+  }
+}
+
+@layer base {
+  html {
+    font-size: 1rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-copy font-normal text-foreground antialiased;
+  }
+
+  h1 {
+    @apply text-h1 font-medium text-foreground;
+  }
+
+  h2 {
+    @apply text-h2 font-semibold text-foreground;
+  }
+
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply text-h2 font-medium text-foreground;
+  }
+}
